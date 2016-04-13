@@ -1,6 +1,6 @@
 **[Repositorio Oficial De Phaser](https://github.com/photonstorm/phaser/tree/v2.4.6#getting-started)**
 
-Tiene muchos otros enlaces de interes y ademas instrucciones de instalacion, configuracion y mas
+Tiene muchos otros enlaces de interés y además instrucciones de instalación, configuración y más
 
 **[Game Mechanic Explorer](http://gamemechanicexplorer.com/)**
 
