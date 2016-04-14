@@ -17,3 +17,7 @@ The Phaser Sandbox allows you to code games in your browser without having to do
 The powerful editor features Phaser code assists, JavaScript snippets and lots of the features you've come to love in editors like Sublime and Brackets.
 
 Once finished you can save, export or share your game.
+
+**[Phaser Editor](http://phasereditor.boniatillo.com/)**
+
+Es un editor para phaser que permite desarrollar fácilmente. Tiene un web server integrado, autocompletación entre otras funcionalidades.
