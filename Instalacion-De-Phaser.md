@@ -22,3 +22,10 @@ Descargamos unicamente el archivo que necesitamos, ideal para conexiones lentas
 **Opción js:**
 
 El mismo archivo que el min.js pero sin comprimir, de manera que se puede leer el contenido
+
+**Servidor Web**
+
+Se debe instalar un servidor web para poder trabajar con phaser, podemos instalar Xampp, recomendado por los desarrolladores de Phaser
+
+Xampp es facil de instalar, la carpeta en la que pones los archivos esta en:
+C:\xampp\htdocs (Windows)
