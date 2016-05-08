@@ -9,7 +9,32 @@ CrearPlay(), con esta funcion se crea el boton de play/reset que permite iniciar
 
 CrearVector(x,y,potencia,angulo), con esta funcion se crea un vector. El vector necesita la posicion en x, y, su
 magnitud y el angulo en grados. Se pueden crear varios vectores sin problema alguno, los vectores se colocan sobre el personaje y al presionar Play el personaje recibe el impulso indicado por el vector.
+Los vectores tienen el "centro" en el centro geometrico del sprite, hice eso para que se pudiera rotar naturalmente
+Devuelve un vector, se puede guardar en una variable para hacerle referencia luego.
 
+CrearCuadroVector(x,y,vector), con esta funcion se crea una caja para controlar un vector previamente creado. Al arrastrar un "numero magnitud" a la caja, esta cambia el modulo del vector que referencia para que se adecue al valor de dicho numero. Falta implementar el cambio a el angulo del vector referenciado
+Se deberian poder hacer multiples cajas (no probado).
+La variable global declarada en el nivel 1 llamada "listaDeCuadros", sirve para que se detecte en que caja es que se esta soltando el numero. Cuando se crea una caja, debe hacerse push a esta lista (esto se deberia meter dentro de esta funcion despues)
 
+game.add.sprite(x,y,'salida'), no es una funcion, pero basta con llamar a esto para crear una salida en la posicion
+dada, el juego detecta que es una salida dentro de ControlJugador();
 
+posInicXPlayer, a esta variable global se le asigna un numero para que sea en ese punto horizontal en el que siempre "spawnee" el jugador
+
+posInicYPlayer, a esta variable global se le asigna un numero para que sea en ese punto vertical en el que siempre "spawnee" el jugador, en phaser el eje y esta invertido, ojo con eso.
+
+CrearJugador(posInicXPlayer, posInicYPlayer); esta funcion crea un jugador y lo asigna a la variable global "jugador"
+
+game.add.sprite(0, 0, 'fondo') con esto se pone el fondo en el juego
+
+Para crear una plataforma se puede usar esto:
+
+var plataforma = platforms.create(0, game.world.height - 64, 'plataforma');
+Recuerden que para crear un objeto tienen que cargar la imagen que va a usar primero en la funcion preload, ahi le dan el nombre 'plataforma' a esa imagen
+
+plataforma.scale.setTo(1, 1);
+Si quieren deformar la imagen para que sea mas pequeña o mas grande, pueden cambiar los parametros en esto
+
+plataforma.body.immovable = true;
+Para que el piso no sea afectado por la gravedad le agregamos esta propiedad
     
