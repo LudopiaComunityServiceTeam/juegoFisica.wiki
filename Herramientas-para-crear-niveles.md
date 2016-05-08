@@ -7,14 +7,18 @@ CrearTimer(), con esta funcion se crea un reloj que cuenta hasta 9, el reloj no 
 
 CrearPlay(), con esta funcion se crea el boton de play/reset que permite iniciar el movimiento en el juego
 
-CrearVector(x,y,potencia,angulo), con esta funcion se crea un vector. El vector necesita la posicion en x, y, su
-magnitud y el angulo en grados. Se pueden crear varios vectores sin problema alguno, los vectores se colocan sobre el personaje y al presionar Play el personaje recibe el impulso indicado por el vector.
-Los vectores tienen el "centro" en el centro geometrico del sprite, hice eso para que se pudiera rotar naturalmente
+CrearVector(x,y,potencia,angulo), con esta funcion se crea un vector.
+El vector necesita la posicion en x, y, su magnitud y el angulo en grados.
+Se pueden crear varios vectores sin problema alguno, los vectores se colocan sobre el personaje y al presionar Play el personaje recibe el impulso indicado por el vector.
+Los vectores tienen el "centro" en el centro geometrico del sprite, hice eso para que se pudiera rotar naturalmente.
 Devuelve un vector, se puede guardar en una variable para hacerle referencia luego.
 
-CrearCuadroVector(x,y,vector), con esta funcion se crea una caja para controlar un vector previamente creado. Al arrastrar un "numero magnitud" a la caja, esta cambia el modulo del vector que referencia para que se adecue al valor de dicho numero. Falta implementar el cambio a el angulo del vector referenciado
+CrearCuadroVector(x,y,vector), con esta funcion se crea una caja para controlar un vector previamente creado.
+Al arrastrar un "numero magnitud" a la caja, esta cambia el modulo del vector que referencia para que se adecue al valor de dicho numero.
+Falta implementar el cambio a el angulo del vector referenciado.
 Se deberian poder hacer multiples cajas (no probado).
-La variable global declarada en el nivel 1 llamada "listaDeCuadros", sirve para que se detecte en que caja es que se esta soltando el numero. Cuando se crea una caja, debe hacerse push a esta lista (esto se deberia meter dentro de esta funcion despues)
+La variable global declarada en el nivel 1 llamada "listaDeCuadros", sirve para que se detecte en que caja es que se esta soltando el numero.
+Cuando se crea una caja, debe hacerse push a esta lista (esto se deberia meter dentro de esta funcion despues)
 
 game.add.sprite(x,y,'salida'), no es una funcion, pero basta con llamar a esto para crear una salida en la posicion
 dada, el juego detecta que es una salida dentro de ControlJugador();
