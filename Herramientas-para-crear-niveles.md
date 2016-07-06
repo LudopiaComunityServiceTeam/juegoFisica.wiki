@@ -3,6 +3,9 @@ Para hacer un nivel se necesita crear un nuevo archivo .js, en este archivo se p
 En la primera linea debe haber una variable con un nombre, es nombre es como se llama el nivel, cambielo al nombre que guste.
 El resto de los cambios se harian dentro de la funcion "create".
 
+CrearFondo(), colocas el fondo de "hoja de cuaderno"
+
+CrearSalida(x,y), colocas la salida del nivel en las coordenadas x e y.
     
 CrearPiso(), con esta funcion se crea una plataforma que se alinea con la linea roja del cuaderno
 
