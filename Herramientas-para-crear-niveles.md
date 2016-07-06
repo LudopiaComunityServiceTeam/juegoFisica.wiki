@@ -1,5 +1,5 @@
 Para hacer el desarrollo del juego mas facil y amigable se decidieron implementar funciones basicas que se pueden llamar para hacer un nivel con las mecanicas que se tienen.
-Para hacer un nivel se necesita crear un nuevo archivo .js, en este archivo se puede copiar un nivel de los hechos con anterioridad para tener una base, se sugiere agarrar uno que no sea el nivel 1 puesto a que en este archivo hay otras cosas ademas del nivel.
+Para hacer un nivel se necesita crear un nuevo archivo .js, en este archivo se puede copiar un nivel de los hechos con anterioridad para tener una base.
 En la primera linea debe haber una variable con un nombre, es nombre es como se llama el nivel, cambielo al nombre que guste.
 El resto de los cambios se harian dentro de la funcion "create".
 
@@ -48,7 +48,7 @@ Si quieren deformar la imagen para que sea mas pequeña o mas grande, pueden cam
 plataforma.body.immovable = true;
 Para que el piso no sea afectado por la gravedad le agregamos esta propiedad
 
-Una vez terminado el nivel, se debe abrir Nivel1.js en donde se cambiara la variable global "niveles" para que tenga el nombre de su .js en la posicion que quieran que este el nivel.
+Una vez terminado el nivel, se debe abrir SeleccionDeNivel.js en donde se cambiara la variable global "niveles" para que tenga el nombre de su .js en la posicion que quieran que este el nivel.
 Tambien se debe cambiar el archivo Iniciar_juego.js en donde se debe agregar (game.state.add('<<nombre del archivo>>', <<nombre de la variable en la primera linea del archivo de su nivel>>))
 Por ultimo se debe cambiar el Juegofisica.html para que carge su .js esto se hace con:
 <script src = "<<nombre de su archivo/nivel>>.js"> </script>
