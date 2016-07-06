@@ -49,9 +49,9 @@ plataforma.body.immovable = true;
 Para que el piso no sea afectado por la gravedad le agregamos esta propiedad
 
 Una vez terminado el nivel, se debe abrir SeleccionDeNivel.js en donde se cambiara la variable global "niveles" para que tenga el nombre de su .js en la posicion que quieran que este el nivel.
-Tambien se debe cambiar el archivo Iniciar_juego.js en donde se debe agregar (game.state.add('nombre del archivo', nombre de la variable en la primera linea del archivo de su nivel))
+Tambien se debe cambiar el archivo Iniciar_juego.js en donde se debe agregar game.state.add('nombre del archivo', nombre de la variable en la primera linea del archivo de su nivel)
 Por ultimo se debe cambiar el Juegofisica.html para que carge su .js esto se hace con:
-<script src = "nombre de su archivo/nivel.js"> </script>
+script src = "nombre de su archivo/nivel.js"    /script
 Con esto se deberia poder llegar a su nivel al pasar los niveles que le preceden.
 
 
