@@ -13,6 +13,8 @@ CrearTimer(), con esta funcion se crea un reloj que cuenta hasta 9, el reloj no 
 
 CrearPlay(), con esta funcion se crea el boton de play/reset que permite iniciar el movimiento en el juego
 
+CrearBotonDeNivel(x,y,nivel), crea un boton que al ser presionado te lleva al nivel que se le ponga en el 3er parametro
+
 CrearVector(x,y,potencia,angulo), con esta funcion se crea un vector.
 El vector necesita la posicion en x, y, su magnitud y el angulo en grados.
 Se pueden crear varios vectores sin problema alguno, los vectores se colocan sobre el personaje y al presionar Play el personaje recibe el impulso indicado por el vector.
@@ -49,7 +51,9 @@ plataforma.body.immovable = true;
 Para que el piso no sea afectado por la gravedad le agregamos esta propiedad
 
 Una vez terminado el nivel, se debe abrir SeleccionDeNivel.js en donde se cambiara la variable global "niveles" para que tenga el nombre de su .js en la posicion que quieran que este el nivel.
+
 Tambien se debe cambiar el archivo Iniciar_juego.js en donde se debe agregar game.state.add('nombre del archivo', nombre de la variable en la primera linea del archivo de su nivel)
+
 Por ultimo se debe cambiar el Juegofisica.html para que carge su .js esto se hace con:
 script src = "nombre de su archivo/nivel.js"    /script
 Con esto se deberia poder llegar a su nivel al pasar los niveles que le preceden.
